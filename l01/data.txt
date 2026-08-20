@@ -1,0 +1,129 @@
+LIST OF CANDIDATES
+ID: 1
+Full Name: Nguyen Xuan Son
+Birth Date: 2004
+Address: Can Tho
+Phone: 0123456789
+Email: sonnguyen@gmail.com
+Candidate Type: 0
+Year of Experience: 0
+Professional Skill: Java
+--------------------------------
+ID: 2
+Full Name: Pham Duy Manh
+Birth Date: 2000
+Address: Ha Noi
+Phone: 01234567890
+Email: duymanh@gmail.com
+Candidate Type: 0
+Year of Experience: 5
+Professional Skill: Java
+--------------------------------
+ID: 3
+Full Name: Pham Huy Hoang
+Birth Date: 2003
+Address: Can Tho
+Phone: 01234567890
+Email: huyhoang@gmail.com
+Candidate Type: 1
+Graduation Date: 01/03/2024
+Graduation Rank: Good
+Education: FPT University
+--------------------------------
+ID: 4
+Full Name: Nguyen Cong Phuong
+Birth Date: 2002
+Address: Ho Chi Minh
+Phone: 0123456789
+Email: phuong@gmail.com
+Candidate Type: 1
+Graduation Date: 15/06/2022
+Graduation Rank: Excellence
+Education: Can Tho University
+--------------------------------
+ID: 5
+Full Name: Nguyen Hoang Duc
+Birth Date: 2001
+Address: Da Nang
+Phone: 01234567890
+Email: hoangduc@gmail.com
+Candidate Type: 2
+Majors: Information Technology
+Semester: Semester 1
+University Name: Bach Khoa University
+--------------------------------
+ID: 6
+Full Name: Do Hung Dung
+Birth Date: 2000
+Address: Hai Phong
+Phone: 01234567890
+Email: dunghung@gmail.com
+Candidate Type: 2
+Majors: Computer Science
+Semester: Semester 2
+University Name: Can Tho University
+--------------------------------
+ID: 7
+Full Name: Dang Van Lam
+Birth Date: 2003
+Address: Ha Noi
+Phone: 0919999999
+Email: Lamdang@gmail.com
+Candidate Type: 1
+Graduation Date: 12/03/2018
+Graduation Rank: Good
+Education: Bach Khoa Ha Noi
+--------------------------------
+ID: 9
+Full Name: Patrick Le Giang
+Birth Date: 1988
+Address: Phu Tho
+Phone: 0912222222
+Email: patrick@gmail.com
+Candidate Type: 2
+Majors: Java
+Semester: summer2026
+University Name: Ha Noi University
+--------------------------------
+ID: 11
+Full Name: abc aaa
+Birth Date: 2026
+Address: ct
+Phone: 0999999999
+Email: abc@gmail.vn
+Candidate Type: 0
+Year of Experience: 3
+Professional Skill: a
+--------------------------------
+ID: 111
+Full Name: a a
+Birth Date: 2012
+Address: 2
+Phone: 0999999999
+Email: abc@123.vn
+Candidate Type: 0
+Year of Experience: 3
+Professional Skill: 3
+--------------------------------
+ID: 22
+Full Name: a a
+Birth Date: 2011
+Address: 1
+Phone: 0111111111
+Email: a@a.a
+Candidate Type: 1
+Graduation Date: 22/02/2025
+Graduation Rank: Good
+Education: A
+--------------------------------
+ID: 33
+Full Name: a a
+Birth Date: 2023
+Address: 1
+Phone: 0111111111
+Email: a@a.a
+Candidate Type: 2
+Majors: C
+Semester: 3
+University Name: A
+--------------------------------
