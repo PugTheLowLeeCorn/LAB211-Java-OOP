@@ -302,7 +302,7 @@ public class Validation {
 
             // Check the required email format.
             if (email.matches(
-                    "[A-Za-z0-9]+@[A-Za-z0-9]+(\\.[A-Za-z0-9]+){1,2}")) {
+                    "[A-Za-z0-9]+@[A-Za-z0-9]+(?:\\.[A-Za-z0-9]+){1,2}")) {
                 return email;
             }
 
