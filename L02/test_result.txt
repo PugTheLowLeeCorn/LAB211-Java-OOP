@@ -1,0 +1,124 @@
+Input Student ID: test id c  ki t? ??t bi?t "12
+FAIL - Student ID must start with 2 letters and contain only letters and numbers.
+Input Student ID: test id chu?n SE1
+FAIL - Student ID must start with 2 letters and contain only letters and numbers.
+Input Student ID: SE1
+Input Student Name: TAI12
+FAIL - Student name must contain only letters and spaces.
+Input Student Name: TAI'@@@
+FAIL - Student name must contain only letters and spaces.
+Input Student Name: PHAN TAI
+Input Semester: [][]
+FAIL - Semester must contain only letters and numbers.
+Input Semester: 12[[]]
+FAIL - Semester must contain only letters and numbers.
+Input Semester: SP1
+Input Course: Java
+Input Student ID: SE1 TEST DK CUNG 1 H?C 1 KI
+FAIL - Student ID must start with 2 letters and contain only letters and numbers.
+Input Student ID: SE1
+Input Semester: SP1
+Input Course: Java
+Input Student ID: SP1
+Input Semester: sp
+Input Course: Java
+Input Student ID: SE17
+Input Student Name: HUU TAI
+Input Semester: SP1
+Input Course: Java
+Input Student ID: SE18
+Input Student Name: HIEU TRANG
+Input Semester: SP1
+Input Course: .Net
+Input Student ID: SE18
+Input Course: .Net
+Input Student ID: s
+FAIL - Student ID must start with 2 letters and contain only letters and numbers.
+Input Student ID: sp1
+Input Student ID: spp
+Input Student Name: 1
+FAIL - Student name must contain only letters and spaces.
+Input Student ID: SE1
+Input Semester: sp1
+Input Course: Java
+Input Student ID: 211
+FAIL - Student ID must start with 2 letters and contain only letters and numbers.
+Input Student ID: SE1
+FAIL - Input cannot be empty. Please try again.
+Input Semester: sp1
+Input Course: .Net
+Input Student ID: SE1
+FAIL - Please enter Y or N.
+FAIL - Please enter Y or N.
+PASS - Program exited.
+Input Student ID: SE1
+Input Student ID: SE1
+Input Course: .Net
+Input Student ID: SE19
+Input Student Name: BINH
+Input Semester: SP2
+Input Course: C/C++
+Input Student ID: SE1
+Input Semester: SP2
+Input Course: Java
+Input Student ID: SE1
+FAIL - Invalid number. Please enter a number.
+FAIL - Choice must be between 1 and 3
+Input Student ID: SE1
+Input Course: Java
+Input Student ID: SE1
+Input Semester: SP1
+Input Course: Java
+Input Student ID: SE1
+Input Semester: SP3
+Input Course: Java
+Input Student ID: SE1
+Input Student ID: SE1
+Input Semester: SP1
+Input Course: C/C++
+Input Student ID: SE1
+Input Course: Java
+Input Student ID: SE1
+Input Student ID: SE1
+Input Student ID: SE1
+Input Student ID: SE1
+Input Student ID: SE1
+FAIL - Please enter Y or N.
+Input Student ID: SE1
+Input Student ID: SE20
+Input Student Name: VIET QUOC
+Input Semester: SP3
+Input Course: Java
+Input Student ID: SE21
+Input Student Name: BAO NGAN
+Input Semester: SP1
+Input Course: .Net
+Input Student ID: se1
+Input Student ID: SE1
+Input Student ID: SE1
+Input Student ID: SE19
+Input Student ID: se1
+Input Course: Java
+Input Student ID: se1
+Input Student ID: se1
+Input Student ID: SE1
+Input Semester: SP2
+Input Course: Java
+Input Student ID: SE1
+Input Semester: SP2
+Input Course: .Net
+Input Student ID: SE1
+FAIL - Invalid choice. Please choose 1, 2 or 3.
+Input Course: Java
+Input Student ID: SE1
+Input Student ID: se1
+Input Student ID: se1
+Input Student ID: se1
+Input Student ID: CE12
+Input Student Name: TIN
+Input Semester: sp1
+Input Course: Java
+Input Student ID: ce13
+Input Student Name: TIN
+Input Semester: SP1
+Input Course: Java
